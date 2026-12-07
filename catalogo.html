@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Catálogo // SYMONS' ARTS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">SYMON'S ARTS<span>®</span></a>
+
+      <nav class="nav" id="nav">
+        <a href="index.html">Início</a>
+        <a href="catalogo.html" class="active">Catálogo</a>
+        <a href="sobre.html">O Estúdio</a>
+        <a href="contato.html">Orçamento</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="contato.html" class="btn btn-black btn-sm">Pedido Personalizado</a>
+        <button class="burger" id="burger" aria-label="Menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <div class="tag">CATÁLOGO COMPLETO</div>
+        <h1>PEÇAS PRONTAS PARA PERSONALIZAR</h1>
+        <p>Filtre por categoria, escolha o produto e peça seu orçamento direto no WhatsApp com a referência.</p>
+
+        <!-- FILTROS -->
+        <div class="filter-bar" id="filterBar">
+          <button class="filter-btn active" data-filter="all">Todos (08)</button>
+          <button class="filter-btn" data-filter="drinkware">Drinkware</button>
+          <button class="filter-btn" data-filter="vestuario">Vestuário &amp; Tote</button>
+          <button class="filter-btn" data-filter="papelaria">Papelaria</button>
+          <button class="filter-btn" data-filter="kits">Kits</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="products-grid" id="productsGrid">
+
+          <!-- PRODUTO 1 -->
+          <article class="product-card" data-category="drinkware">
+            <div class="product-img">
+              <span class="product-badge">GRAVAÇÃO A LASER</span>
+              <img src="https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?auto=format&fit=crop&w=700&q=80" alt="Caneca Cerâmica Fosca" class="bw-img" />
+            </div>
+            <div class="product-info">
+              <div class="product-meta">
+                <span>DRINKWARE</span>
+                <span>MÍN. 1 UNID.</span>
+              </div>
+              <h3>Caneca Cerâmica Matte 320ml</h3>
+              <p>Acabamento preto fosco com gravação em baixo relevo ou silk branco de alta resistência.</p>
+              <div class="product-footer">
+                <strong class="price">A partir de R$ 42,90</strong>
+                <a href="#" class="btn btn-black btn-sm js-whatsapp" data-item="Caneca Cerâmica Matte 320ml">Pedir este ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- PRODUTO 2 -->
+          <article class="product-card" data-category="drinkware">
+            <div class="product-img">
+              <span class="product-badge">TÉRMICO 12H</span>
+              <img src="https://images.unsplash.com/photo-1602143407151-7111542de6e8?auto=format&fit=crop&w=700&q=80" alt="Garrafa Térmica Inox" class="bw-img" />
+            </div>
+            <div class="product-info">
+              <div class="product-meta">
+                <span>DRINKWARE</span>
+                <span>MÍN. 1 UNID.</span>
+              </div>
+              <h3>Garrafa Térmica Inox 500ml</h3>
+              <p>Parede dupla em aço inox com gravação a laser permanente. Ideal para rotina e brindes.</p>
+              <div class="product-footer">
+                <strong class="price">A partir de R$ 68,00</strong>
+                <a href="#" class="btn btn-black btn-sm js-whatsapp" data-item="Garrafa Térmica Inox 500ml">Pedir este ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- PRODUTO 3 -->
+          <article class="product-card" data-category="vestuario">
+            <div class="product-img">
+              <span class="product-badge">ALGODÃO CRU</span>
+              <img src="https://images.unsplash.com/photo-1597484661643-2f5fef640dd1?auto=format&fit=crop&w=700&q=80" alt="Ecobag Algodão Cru" class="bw-img" />
+            </div>
+            <div class="product-info">
+              <div class="product-meta">
+                <span>VESTUÁRIO &amp; TOTE</span>
+                <span>MÍN. 5 UNID.</span>
+              </div>
+              <h3>Ecobag Heavyweight 300g</h3>
+              <p>Lona de algodão cru reforçada com estampa em serigrafia preta de alta definição.</p>
+              <div class="product-footer">
+                <strong class="price">A partir de R$ 29,90</strong>
+                <a href="#" class="btn btn-black btn-sm js-whatsapp" data-item="Ecobag Heavyweight 300g">Pedir este ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- PRODUTO 4 -->
+          <article class="product-card" data-category="vestuario">
+            <div class="product-img">
+              <span class="product-badge">STREET FIT</span>
+              <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=700&q=80" alt="Camiseta Oversized" class="bw-img" />
+            </div>
+            <div class="product-info">
+              <div class="product-meta">
+                <span>VESTUÁRIO &amp; TOTE</span>
+                <span>MÍN. 1 UNID.</span>
+              </div>
+              <h3>Camiseta Oversized 100% Algodão</h3>
+              <p>Malha encorpada fio 26.1 penteado. Estampa frente e costas em DTF ou silk.</p>
+              <div class="product-footer">
+                <strong class="price">A partir de R$ 79,90</strong>
+                <a href="#" class="btn btn-black btn-sm js-whatsapp" data-item="Camiseta Oversized 100% Algodão">Pedir este ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- PRODUTO 5 -->
+          <article class="product-card" data-category="papelaria">
+            <div class="product-img">
+              <span class="product-badge">CAPA DURA</span>
+              <img src="https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=700&q=80" alt="Caderno Minimalista" class="bw-img" />
+            </div>
+            <div class="product-info">
+              <div class="product-meta">
+                <span>PAPELARIA</span>
+                <span>MÍN. 5 UNID.</span>
+              </div>
+              <h3>Caderno Executivo Preto Soft-Touch</h3>
+              <p>160 páginas pontilhadas em papel pólen 90g, elástico e gravação em hot stamping.</p>
+              <div class="product-footer">
+                <strong class="price">A partir de R$ 38,00</strong>
+                <a href="#" class="btn btn-black btn-sm js-whatsapp" data-item="Caderno Executivo Preto Soft-Touch">Pedir este ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- PRODUTO 6 -->
+          <article class="product-card" data-category="papelaria">
+            <div class="product-img">
+              <span class="product-badge">HOME OFFICE</span>
+              <img src="https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?auto=format&fit=crop&w=700&q=80" alt="Deskpad Minimalista" class="bw-img" />
+            </div>
+            <div class="product-info">
+              <div class="product-meta">
+                <span>PAPELARIA</span>
+                <span>MÍN. 1 UNID.</span>
+              </div>
+              <h3>Deskpad Couro Ecológico 70x30cm</h3>
+              <p>Base antiderrapante com gravação discreta no canto inferior. Visual limpo para mesa.</p>
+              <div class="product-footer">
+                <strong class="price">A partir de R$ 59,90</strong>
+                <a href="#" class="btn btn-black btn-sm js-whatsapp" data-item="Deskpad Couro Ecológico 70x30cm">Pedir este ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- PRODUTO 7 -->
+          <article class="product-card" data-category="kits">
+            <div class="product-img">
+              <span class="product-badge">MAIS VENDIDO</span>
+              <img src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=700&q=80" alt="Kit Boas-Vindas" class="bw-img" />
+            </div>
+            <div class="product-info">
+              <div class="product-meta">
+                <span>KITS &amp; EVENTOS</span>
+                <span>MÍN. 3 KITS</span>
+              </div>
+              <h3>Box Onboarding / Boas-Vindas</h3>
+              <p>Caixa rígida preta + Garrafa Térmica + Caderno Soft-Touch + Cartão personalizado.</p>
+              <div class="product-footer">
+                <strong class="price">A partir de R$ 139,00</strong>
+                <a href="#" class="btn btn-black btn-sm js-whatsapp" data-item="Box Onboarding / Boas-Vindas">Pedir este ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- PRODUTO 8 -->
+          <article class="product-card" data-category="kits">
+            <div class="product-img">
+              <span class="product-badge">PRESENTE</span>
+              <img src="https://images.unsplash.com/photo-1513201099705-a9746e1e201f?auto=format&fit=crop&w=700&q=80" alt="Kit Coffee Break" class="bw-img" />
+            </div>
+            <div class="product-info">
+              <div class="product-meta">
+                <span>KITS &amp; EVENTOS</span>
+                <span>MÍN. 1 KIT</span>
+              </div>
+              <h3>Kit Coffee Studio</h3>
+              <p>Caneca Matte + Porta-copos minimalista + Embalagem presenteável com cinta customizada.</p>
+              <div class="product-footer">
+                <strong class="price">A partir de R$ 64,90</strong>
+                <a href="#" class="btn btn-black btn-sm js-whatsapp" data-item="Kit Coffee Studio">Pedir este ↗</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="brand">SYMON'S ARTS<span>®</span></div>
+        <p>Estúdio de Personalizados &amp; Objetos Autorais.</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Início</a>
+        <a href="catalogo.html">Catálogo</a>
+        <a href="sobre.html">O Estúdio</a>
+        <a href="contato.html">Orçamento</a>
+      </div>
+    </div>
+    <div class="footer-copy">
+      <p>Modelo demonstrativo desenvolvido por  Maria Billig</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

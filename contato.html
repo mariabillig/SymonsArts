@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Orçamento // SYMON'S ARTS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">SYMON'S ARTS<span>®</span></a>
+
+      <nav class="nav" id="nav">
+        <a href="index.html">Início</a>
+        <a href="catalogo.html" target="_blank" rel="noopener">Catálogo ↗</a>
+        <a href="sobre.html">O Estúdio</a>
+        <a href="contato.html" class="active">Orçamento</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="catalogo.html" target="_blank" rel="noopener" class="btn btn-black btn-sm">Ver Catálogo ↗</a>
+        <button class="burger" id="burger" aria-label="Menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <div class="tag">ORÇAMENTO RÁPIDO</div>
+        <h1>MONTE SEU PEDIDO EM 1 MINUTO</h1>
+        <p>Preencha os detalhes abaixo e enviaremos sua solicitação formatada direto para o WhatsApp da produção.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-grid">
+        <form class="quote-form" id="quoteForm">
+          <div class="form-group">
+            <label for="nome">Seu nome ou empresa</label>
+            <input type="text" id="nome" placeholder="Ex.: Camila / Estúdio Nove" required />
+          </div>
+
+          <div class="form-group">
+            <label for="produto">Produto de interesse</label>
+            <select id="produto">
+              <option value="Caneca Cerâmica Matte">Caneca Cerâmica Matte</option>
+              <option value="Garrafa Térmica Inox">Garrafa Térmica Inox</option>
+              <option value="Ecobag Heavyweight">Ecobag Heavyweight</option>
+              <option value="Camiseta Oversized">Camiseta Oversized</option>
+              <option value="Caderno Soft-Touch">Caderno Soft-Touch</option>
+              <option value="Kit / Box Corporativo">Kit / Box Corporativo</option>
+              <option value="Outro projeto sob medida">Outro projeto sob medida</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="quantidade">Quantidade estimada</label>
+            <input type="number" id="quantidade" min="1" value="10" required />
+          </div>
+
+          <div class="form-group">
+            <label for="detalhes">Ideia de personalização / Prazo desejado</label>
+            <textarea id="detalhes" rows="4" placeholder="Ex.: Logo monocromático frente e verso para evento dia 20..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-black">Enviar para o WhatsApp ↗</button>
+        </form>
+
+        <div class="contact-side">
+          <div class="info-card">
+            <h3>ATENDIMENTO DIRETO</h3>
+            <p>Segunda a Sexta, das 09h às 18h.</p>
+            <p><strong>E-mail:</strong> contato@symonsarts.com.br</p>
+            <p><strong>Instagram:</strong> @symonsarts.br</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="brand">SYMON'S ARTS<span>®</span></div>
+        <p>Estúdio de Personalizados &amp; Objetos Autorais.</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Início</a>
+        <a href="catalogo.html" target="_blank" rel="noopener">Catálogo ↗</a>
+        <a href="sobre.html">O Estúdio</a>
+        <a href="contato.html">Orçamento</a>
+      </div>
+    </div>
+    <div class="footer-copy">
+      <p>Modelo demonstrativo desenvolvido por Maria Billig</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
