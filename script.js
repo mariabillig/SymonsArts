@@ -1,5 +1,5 @@
 // Número comercial para redirecionamento (DDI + DDD + número)
-const WHATSAPP_NUMBER = "5548988338464";
+const WHATSAPP_NUMBER = "5548988336968";
 
 // 1. Menu Mobile
 const burger = document.getElementById("burger");
