@@ -1,5 +1,5 @@
 // Número comercial para redirecionamento (DDI + DDD + número)
-const WHATSAPP_NUMBER = "5547988704008";
+const WHATSAPP_NUMBER = "5548988338464";
 
 // 1. Menu Mobile
 const burger = document.getElementById("burger");
@@ -14,7 +14,7 @@ if (burger && nav) {
 // 2. Botões de pedido no Catálogo (abrem WhatsApp em nova aba com o nome do produto)
 document.querySelectorAll(".js-whatsapp").forEach((btn) => {
   const item = btn.getAttribute("data-item") || "um produto personalizado";
-  const text = encodeURIComponent(`Olá! Vi o catálogo da KROMA e gostaria de fazer um orçamento para: ${item}.`);
+  const text = encodeURIComponent(`Olá! Vi o catálogo da Symon's Arts e gostaria de fazer um orçamento para: ${item}.`);
   btn.setAttribute("href", `https://wa.me/${WHATSAPP_NUMBER}?text=${text}`);
   btn.setAttribute("target", "_blank");
   btn.setAttribute("rel", "noopener noreferrer");
